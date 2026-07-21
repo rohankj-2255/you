@@ -1,0 +1,45 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+.navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 100px;
+background:white;
+position:absolute;
+width:100%;
+z-index:100;
+}
+
+.logo h2{
+color:#ff6b2c;
+}
+
+.nav-menu{
+display:flex;
+gap:35px;
+list-style:none;
+font-weight:500;
+color:#555;
+}
+
+.nav-menu li{
+cursor:pointer;
+}
+
+.nav-btn{
+
+padding:12px 28px;
+background:#ff6b2c;
+border:none;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
