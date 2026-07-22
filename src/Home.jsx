@@ -1,7 +1,7 @@
 import "./Home.css";
-import food from "../assets/food.png";
-import leaf1 from "../assets/leaf1.png";
-import leaf2 from "../assets/leaf2.png";
+import food from "./assets/food.jpg";
+import leaf1 from "./assets/leaf1.jpg";
+import leaf2 from "./assets/leaf2.jpg";
 
 const Hero = () =>{
   return (
