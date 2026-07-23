@@ -2,7 +2,6 @@ import "./Home.css";
 import food from "./assets/food.jpg";
 import leaf1 from "./assets/leaf1.jpg";
 import leaf2 from "./assets/leaf2.jpg";
-import Booktable from './Booktable.jsx'
 const Hero = () =>{
   return (
     <section className="hero">

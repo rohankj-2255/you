@@ -1,49 +1,85 @@
-.card-body h2 {
+
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+}
+
+.container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.title {
   text-align: center;
-  color: #c62747;
-  margin-bottom: 15px;
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h2 {
+  color: #222;
+  margin-bottom: 12px;
+  font-size: 1.5rem;
 }
 
 .card-body p {
-  color: #c97a7a;
-  font-size: 15px;
+  color: #666;
   line-height: 1.6;
-  height: 140px;
-  overflow-y: auto;
-  margin-bottom: 20px;
-}
-
-.card-body p::-webkit-scrollbar {
-  width: 5px;
-}
-
-.card-body p::-webkit-scrollbar-thumb {
-  background: #ff2222;
-  border-radius: 10px;
+  margin-bottom: 18px;
+/*
+  Show only 4 lines */
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden; 
 }
 
 .card-body button {
-  width: 100%;
-  padding: 12px;
-  border: none;
-  background: #ff223c;
+  background: #ff6b35;
   color: white;
-  font-size: 17px;
-  border-radius: 8px;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
   cursor: pointer;
+  font-size: 16px;
   transition: 0.3s;
 }
 
 .card-body button:hover {
-  background: #e61920;
-}
-
-@media (max-width: 768px) {
-  .title {
-    font-size: 30px;
-  }
-
-  .card {
-    width: 90%;
-  }
+  background: rgba(20, 185, 75, 0);
 }

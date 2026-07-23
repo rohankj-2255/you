@@ -17,7 +17,7 @@ createRoot(document.getElementById('root')).render(
  <Routes>
  
 <Route path ="/"  element={<Home/>}/>
-<Route path="/Menu" element={<Menu/>}/>
+<Route path="/Menu" element={<Api/>}/>
 <Route path="/pages" element={<Pages/>}/>
 <Route path="/Reservation" element={<Reservation/>}/>
 <Route path="/Contact" element={<Contact/>}/>
@@ -25,7 +25,7 @@ createRoot(document.getElementById('root')).render(
 
  </Routes>
  </BrowserRouter>
-  
+   
    
   </StrictMode>,
 );
