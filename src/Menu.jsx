@@ -1,5 +1,4 @@
 import "./Menu.css";
-
 const menuItems = [
   {
     id: 1,

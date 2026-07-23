@@ -13,13 +13,13 @@ const Navbar = ()  => {
         
         <Link to="/"><li>Home</li></Link>
         <Link to="/Menu"><li>Menu</li></Link>
-        <li>Pages</li>
-        <li>Reservation</li>
-        <li>Contact</li>
+        <Link to="/Pages"><li>Pages</li></Link>
+        <Link to="/Reservation"><li>Reservation</li></Link>
+        <Link to= "/Contact"><li>Contact</li></Link>
       </ul>
 
       <button className="nav-btn">
-        Book Table
+      <Link to="/Booktable"><li>Booktable</li></Link>
       </button>
 
     </nav>
